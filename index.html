@@ -1,0 +1,337 @@
+<!-- повідомляємо браузеру що це HTML5 -->
+<!DOCTYPE html>
+
+<!-- початок html документа -->
+<html lang="en">
+
+<head>
+
+  <!-- кодування тексту -->
+  <meta charset="UTF-8">
+
+  <!-- адаптація під телефони -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- назва вкладки -->
+  <title>Gaming Website</title>
+
+  <!-- тут ми пишемо CSS стилі -->
+  <style>
+ .ga{margin: 10px;}   /* стилі для всього body */
+    body {
+
+      /* прибираємо білі відступи */
+      margin: 0;
+
+      /* чорний фон */
+      background: black;
+
+      /* шрифт */
+      font-family: Arial;
+    }
+
+    /* 
+    .hero це CLASS
+    
+    class потрібен щоб:
+    - знаходити елемент
+    - стилізувати елемент
+    - використовувати стиль багато разів
+    */
+
+    .hero {
+
+      /* висота на весь екран */
+      height: 45vh;
+
+      /* задній фон */
+      background: black;
+
+      /* колір тексту */
+      color: white;
+
+      /* включаємо flexbox */
+      display: flex;
+
+      /* елементи стають колонкою */
+      flex-direction: column;
+
+      /* вирівнювання по вертикалі */
+      justify-content: center;
+
+      /* вирівнювання по горизонталі */
+      align-items: center;
+    }
+
+    /* стилі для кнопки */
+    button {
+
+      /* внутрішні відступи */
+      padding: 15px 30px;
+
+      /* прибираємо рамку */
+      border: none;
+
+      /* закруглення */
+      border-radius: 10px;
+
+      /* фон кнопки */
+      background: orange;
+
+      /* колір тексту */
+      color: white;
+
+      /* розмір тексту */
+      font-size: 20px;
+
+      /* плавна анімація */
+      transition: 0.3s;
+
+      /* курсор рука */
+      cursor: pointer;
+    }
+
+    /* 
+    :hover це ефект наведення
+    
+    коли мишка наводиться
+    на кнопку — стиль змінюється
+    */
+
+    button:hover {
+
+      /* кнопка стає червоною */
+      background: red;
+
+      /* збільшення кнопки */
+      transform: scale(1.1);
+    }
+  
+  
+  
+  .card img{
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.games{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.card{
+  width: 300px;
+  background: #1a1a1a;
+  color: white;
+      border-radius: 255px;
+      overflow: hidden;
+      box-shadow: 0 0 100px rgba(255, 0, 0, 1.9);
+      transition: 0.3s;
+}
+
+.card:hover{
+  transform: translateY(-10px);
+}
+
+    .card-content{
+      padding: 20px;
+    }
+
+    .card h2{
+      margin-top: 0;
+    }
+
+
+  .logo{
+
+color: orange;
+font-size: 35px;
+font-weight:bold;
+
+    letter-spacing:3px;
+
+
+
+
+  }
+
+
+header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 50px;
+
+    background:#111;
+
+    border-bottom:3px solid orange;
+}
+
+nav
+{
+
+display: flex;
+gap: 30px;
+
+
+
+
+}
+nav a
+{
+
+color: white;
+text-decoration: none;
+font-size: 20px;
+transition: 0.3s;
+
+
+
+
+}
+nav a:hover
+{
+
+color: orange;
+transform:translateY(-20px);
+
+}
+.logo
+{
+
+
+color: orange;font-size: 35px;
+font-weight:bold;
+letter-spacing:3px;
+animation: glow 2s infinite;
+
+}
+@keyframes glow{
+
+    0%{
+        text-shadow:0 0 10px orange;
+    } 
+    50%{text-shadow: 0 0 20px orange,
+    
+    0 0 40px red;} 
+    100%{text-shadow: 0 0 10px orange;}}
+
+  </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        GAME ZONE
+    </div>
+
+    <nav>
+
+        <a href="https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&sortBy=relevancy">Game mods</a>
+
+        <a href="https://steamcommunity.com/app/730/discussions/0/618453594764294931/?l=russian&ctp=1">Hakers</a>
+
+        <a href="https://unity.com/">Unity</a>
+
+        <a href="https://help.steampowered.com,">Contacts</a>
+
+    </nav>
+
+</header>
+
+
+
+
+
+
+  
+
+  <!-- section це секція сайту -->
+  <section class="hero">
+
+    <!-- головний заголовок -->
+    <h1>
+      Gaming Website
+    </h1>
+
+    <!-- абзац -->
+    <p>
+      Best survival games
+    </p>
+
+    <!-- кнопка -->
+    <a href="https://poki.com/ua"><button>
+      Play Now
+    </button></a>
+<a href="play.html"><button class="   ga  ">news steam</button>
+</a>
+
+  </section>
+  <section  class="games">
+
+<div class="card">
+  
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e" alt="game">
+
+<div class="card-content"> 
+  <h2>Minecraft</h2>
+  <p>Explore, build and survive in an  endless world</p>
+  <a href="https://www.minecraft.net/ru-ru"><button>Play</button></a>
+   
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+  
+<img src="https://images.unsplash.com/photo-1511512578047-dfb367046420" alt="game">
+<div class="card-content"> 
+  <h2>Rust</h2>
+  <p>Fight other players and survive at any cost.</p>
+  <a href="https://store.steampowered.com/agecheck/app/252490/"><button>Play</button></a>
+   
+</div>
+
+</div>
+<div class="card">
+  
+<img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8" alt="game">
+<div class="card-content"> 
+  <h2>ДеньZ.</h2>
+  <p>ДеньZ
+Досвід виживання в зомбі-апокаліпсисі.</p>
+ <a href="https://store.steampowered.com/agecheck/app/221100/"> <button>Play</button></a>
+   
+
+  </section>
+
+  
+
+</a>
+<br>
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
+```
